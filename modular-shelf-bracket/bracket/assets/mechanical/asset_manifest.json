@@ -1,0 +1,347 @@
+{
+  "purpose": "Assembly-coordinate source and inspection geometry for the rounded bracket and its receiver",
+  "units": "millimeter numeric coordinates; STL itself has no units",
+  "coordinate_convention": {
+    "x": "outward from wall",
+    "y": "across bracket",
+    "z": "DOWN from shelf"
+  },
+  "source_parameters": {
+    "arm": 30.0,
+    "rail_width": 18.0,
+    "stem_width": 15.0,
+    "wall_thickness": 3.0,
+    "stem_height": 3.0,
+    "flange_height": 3.0,
+    "gusset_size": 10.0,
+    "rib_thickness": 3.0,
+    "rib_inner": 4.5,
+    "clearance": 0.15,
+    "bump_height": 0.4,
+    "receiver_skin": 1.8,
+    "screw_offset": 20.0,
+    "screw_diameter": 4.3,
+    "head_diameter": 8.5,
+    "head_recess": 0.35,
+    "rear": 0.35,
+    "top": 0.05,
+    "bump_count": 2,
+    "bump_x": 25.6,
+    "bump_face": "underside of cover lips",
+    "seat_depth": 0.55,
+    "tip_chamfer": 0.0,
+    "rail_sidewall": 1.35,
+    "bridge_start_x": 30.3,
+    "bridge_end_x": 33.0,
+    "body_inset": 2.0,
+    "rail_bottom_z_down": 8.8,
+    "bridge_top_thickness": 2.5,
+    "channel_width": 9.0,
+    "tab_root": 11.0,
+    "tab_end": 27.200000000000003,
+    "tab_top": -1.4,
+    "key_floor_clearance": 0.15000000000000002
+  },
+  "absolute_mesh_target_mm": 0.02,
+  "parts": {
+    "core_assembly": {
+      "file": "core_assembly.stl",
+      "sha256": "1f6907b22568d6254ea9e624ea22f5063b02290583bfea1dc34cbca803566195",
+      "bounds_assembly_mm": [
+        [
+          0.0,
+          -9.0,
+          -0.0
+        ],
+        [
+          30.0,
+          9.0,
+          30.0
+        ]
+      ],
+      "mesh_validation": {
+        "vertices": 1103,
+        "triangles": 2210,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "closed_shell_count": 1,
+        "shell_signed_volumes_mm3": [
+          3869.205992372885
+        ],
+        "volume_mm3": 3869.205992372885,
+        "bounds_mm": [
+          [
+            0.0,
+            -9.0,
+            -0.0
+          ],
+          [
+            30.0,
+            9.0,
+            30.0
+          ]
+        ],
+        "passed": true
+      }
+    },
+    "receiver_insert_assembly": {
+      "file": "receiver_insert_assembly.stl",
+      "sha256": "62e8d3a16723f0ef23f7c62db7282e68c9f66343722c4f9b7bbf9d7c0e3a9055",
+      "bounds_assembly_mm": [
+        [
+          0.3499999940395355,
+          -10.5,
+          0.05000000074505806
+        ],
+        [
+          33.0,
+          10.5,
+          8.800000190734863
+        ]
+      ],
+      "mesh_validation": {
+        "vertices": 88,
+        "triangles": 172,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "closed_shell_count": 1,
+        "shell_signed_volumes_mm3": [
+          943.1829201086111
+        ],
+        "volume_mm3": 943.1829201086111,
+        "bounds_mm": [
+          [
+            0.3499999940395355,
+            -10.5,
+            0.05000000074505806
+          ],
+          [
+            33.0,
+            10.5,
+            8.800000190734863
+          ]
+        ],
+        "passed": true
+      }
+    },
+    "interface_cavity_assembly": {
+      "file": "interface_cavity_assembly.stl",
+      "sha256": "b999a224d0e39644a626e42a824bbe11a0676e6897316d28cfa2f3e5ce669ad2",
+      "bounds_assembly_mm": [
+        [
+          -0.699999988079071,
+          -10.5,
+          -1.0
+        ],
+        [
+          33.0,
+          10.5,
+          31.0
+        ]
+      ],
+      "mesh_validation": {
+        "vertices": 128,
+        "triangles": 252,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "closed_shell_count": 1,
+        "shell_signed_volumes_mm3": [
+          11361.997243098616
+        ],
+        "volume_mm3": 11361.997243098616,
+        "bounds_mm": [
+          [
+            -0.699999988079071,
+            -10.5,
+            -1.0
+          ],
+          [
+            33.0,
+            10.5,
+            31.0
+          ]
+        ],
+        "passed": true
+      }
+    },
+    "screw_wall_inspection": {
+      "file": "screw_wall_inspection.stl",
+      "sha256": "3b51a31639148677f26ac43634ddba159fe1d5e868becd45bd6a49c898616841",
+      "cad_valid": true,
+      "cad_solids": 1,
+      "cad_volume_mm3": 104.68375770383739,
+      "bounds_assembly_mm": [
+        [
+          -2.200000047683716,
+          -4.249159812927246,
+          15.75
+        ],
+        [
+          2.6500000953674316,
+          4.249159812927246,
+          24.25
+        ]
+      ],
+      "mesh_validation": {
+        "vertices": 869,
+        "triangles": 1734,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "closed_shell_count": 1,
+        "shell_signed_volumes_mm3": [
+          104.61268268846156
+        ],
+        "volume_mm3": 104.61268268846156,
+        "bounds_mm": [
+          [
+            -2.200000047683716,
+            -4.249159812927246,
+            15.75
+          ],
+          [
+            2.6500000953674316,
+            4.249159812927246,
+            24.25
+          ]
+        ],
+        "passed": true
+      },
+      "tessellation": {
+        "absolute_linear_deflection_mm": 0.02,
+        "effective_occt_deflection_setting_mm": 0.02,
+        "max_reported_face_deflection_mm": 0.008004157375925032,
+        "refinement_passes": 1,
+        "angular_deflection_radians": 0.08,
+        "cached_relative_mesh_reused": false,
+        "cad_volume_mm3": 104.68375770383739,
+        "mesh_volume_mm3": 104.61268212684912,
+        "cad_volume_error_percent": 0.06789551554821424
+      }
+    },
+    "screw_shelf_inspection": {
+      "file": "screw_shelf_inspection.stl",
+      "sha256": "f7c1a31dc004a9d9293abc4e119dd71343eacd016ce4ba085da4fb814a649465",
+      "cad_valid": true,
+      "cad_solids": 1,
+      "cad_volume_mm3": 129.8164989325557,
+      "bounds_assembly_mm": [
+        [
+          15.75,
+          -4.249159812927246,
+          -4.199999809265137
+        ],
+        [
+          24.25,
+          4.249159812927246,
+          2.6500000953674316
+        ]
+      ],
+      "mesh_validation": {
+        "vertices": 869,
+        "triangles": 1734,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "closed_shell_count": 1,
+        "shell_signed_volumes_mm3": [
+          129.73879385490676
+        ],
+        "volume_mm3": 129.73879385490676,
+        "bounds_mm": [
+          [
+            15.75,
+            -4.249159812927246,
+            -4.199999809265137
+          ],
+          [
+            24.25,
+            4.249159812927246,
+            2.6500000953674316
+          ]
+        ],
+        "passed": true
+      },
+      "tessellation": {
+        "absolute_linear_deflection_mm": 0.02,
+        "effective_occt_deflection_setting_mm": 0.02,
+        "max_reported_face_deflection_mm": 0.008004157375925032,
+        "refinement_passes": 1,
+        "angular_deflection_radians": 0.08,
+        "cached_relative_mesh_reused": false,
+        "cad_volume_mm3": 129.8164989325557,
+        "mesh_volume_mm3": 129.73879628856062,
+        "cad_volume_error_percent": 0.059855753801718946
+      }
+    },
+    "cover_bumps_assembly": {
+      "file": "cover_bumps_assembly.stl",
+      "sha256": "6c01032ccbaaa6e937c204cc469c814c085271e6b99affe37344bd83dced602e",
+      "bounds_assembly_mm": [
+        [
+          24.5,
+          -8.899999618530273,
+          2.950000047683716
+        ],
+        [
+          26.700000762939453,
+          8.899999618530273,
+          3.4000000953674316
+        ]
+      ],
+      "mesh_validation": {
+        "vertices": 24,
+        "triangles": 40,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "closed_shell_count": 2,
+        "shell_signed_volumes_mm3": [
+          0.8624999880789763,
+          0.8624999880789765
+        ],
+        "volume_mm3": 1.724999976157953,
+        "bounds_mm": [
+          [
+            24.5,
+            -8.899999618530273,
+            2.950000047683716
+          ],
+          [
+            26.700000762939453,
+            8.899999618530273,
+            3.4000000953674316
+          ]
+        ],
+        "passed": true
+      }
+    }
+  }
+}

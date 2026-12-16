@@ -1,0 +1,153 @@
+{
+  "bracket": {
+    "topology": {
+      "vertices": 4162,
+      "triangles": 8328,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistently_wound_edges": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "closed_shell_count": 1,
+      "shell_signed_volumes_mm3": [
+        3861.0788213581527
+      ],
+      "volume_mm3": 3861.0788213581527,
+      "bounds_mm": [
+        [
+          0.0,
+          -1.6653345369377348e-16,
+          -1.7763568394002505e-15
+        ],
+        [
+          30.0,
+          30.0,
+          18.0
+        ]
+      ],
+      "passed": true
+    },
+    "added_mm3": 6.382946149061966e-06,
+    "removed_mm3": 8.127177397679153,
+    "measured_radius_ranges_mm": {
+      "flange_lead": [
+        0.2996425539440923,
+        0.3000003236111375
+      ],
+      "stem_lead": [
+        0.2996425684616148,
+        0.30000015226766086
+      ],
+      "flange_shoulder": [
+        0.2996425528417674,
+        0.30000014674041886
+      ],
+      "wall_tip": [
+        0.29964255284176755,
+        0.3000001467404185
+      ],
+      "wall_side": [
+        0.2996425528417674,
+        0.3000001467404198
+      ]
+    },
+    "bracket_sections": {
+      "stem_width_mm": 15.0,
+      "flange_width_mm": 18.0,
+      "left_right_notch_depths_mm": [
+        0.5499999523162842,
+        0.5499999523162842
+      ]
+    },
+    "screw_checks": {
+      "wall": {
+        "seated_screw_mesh_mm3": 5.856864280272432e-13,
+        "driver_mm3": 0.0
+      },
+      "shelf": {
+        "seated_screw_mesh_mm3": 5.856842974879131e-13,
+        "driver_mm3": 0.0
+      }
+    }
+  },
+  "owl": {
+    "monochrome": {
+      "vertices": 131362,
+      "triangles": 262728,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistently_wound_edges": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "closed_shell_count": 1,
+      "shell_signed_volumes_mm3": [
+        10185.2069340136
+      ],
+      "volume_mm3": 10185.2069340136,
+      "bounds_mm": [
+        [
+          0.05000000074505806,
+          -20.375043869018555,
+          0.0
+        ],
+        [
+          47.850887298583984,
+          20.375041961669922,
+          38.43354034423828
+        ]
+      ],
+      "passed": true
+    }
+  },
+  "motion": {
+    "slide_and_removal_mm": 33,
+    "seated_mm3": 1.1102230246251565e-16,
+    "shelf_gap_mm": 0.05,
+    "lateral_clearance_per_side_mm": 0.15,
+    "tab_tip_rise_tested_mm": 0.55,
+    "raised_tab_interference_mm3": 2.4563624285756692e-11,
+    "slide_overlap_outside_keys_mm3": 4.0661040224459217e-05,
+    "withdrawal_2mm_seated_and_at_shelf_mm3": [
+      [
+        0.607253479529188,
+        0.6072535054529822
+      ],
+      [
+        0.5100789541766196,
+        0.5100789730334674
+      ]
+    ],
+    "bearing_overlap_after_extra_0p02mm_drop_mm3": 0.911859642301811
+  },
+  "visibility": {
+    "front": {
+      "bracket_rays": 524,
+      "exposed": 0
+    },
+    "left": {
+      "bracket_rays": 330,
+      "exposed": 0
+    },
+    "right": {
+      "bracket_rays": 330,
+      "exposed": 0
+    },
+    "underside": {
+      "bracket_rays": 524,
+      "exposed": 0
+    }
+  },
+  "receiver_missing_mm3": 6.347051165702327e-05,
+  "legacy_gauge_occupancy_mm3": {
+    "below_flange": 56.74772666876765,
+    "below_end_bridge": 112.09853673041337
+  },
+  "sha256": {
+    "bracket/bracket-v1.stl": "1977d4bc097f42d9829dc298fe8d8c91da81d453b466880700298bfe02d3cc23",
+    "owl/monochrome.stl": "a2fde036da51877e5916d97118d74e0d52bcdbc411543378307509ee686eae1a"
+  }
+}

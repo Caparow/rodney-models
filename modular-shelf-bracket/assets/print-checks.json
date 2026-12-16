@@ -1,0 +1,98 @@
+{
+  "bracket-v1.3mf": {
+    "plates": [
+      {
+        "plate": 1,
+        "object": "Rounded bracket",
+        "weight_g": 5.46,
+        "seconds": 1409,
+        "supports": true,
+        "warnings": [
+          "not_support_traditional_timelapse",
+          "not_support_traditional_timelapse"
+        ]
+      }
+    ],
+    "layer_height_mm": 0.2,
+    "sha256": "a09c35a5678a64e629c4487f6d2ae4c25f3ba3b8d9b7f3334463f1196ddb2276"
+  },
+  "bracket-v1-owl-set.3mf": {
+    "plates": [
+      {
+        "plate": 1,
+        "object": "Rounded bracket",
+        "weight_g": 5.26,
+        "seconds": 1834,
+        "supports": true,
+        "warnings": [
+          "not_support_traditional_timelapse",
+          "not_support_traditional_timelapse"
+        ]
+      },
+      {
+        "plate": 2,
+        "object": "Owl",
+        "weight_g": 15.06,
+        "seconds": 5339,
+        "supports": true,
+        "warnings": [
+          "not_support_traditional_timelapse",
+          "not_support_traditional_timelapse"
+        ]
+      }
+    ],
+    "layer_height_mm": 0.16,
+    "sha256": "484e3386f488fbffbacf2b2206e181bc3220d47ccda881230b6c40b08c902b00"
+  },
+  "bracket-v1-owl.3mf": {
+    "plates": [
+      {
+        "plate": 1,
+        "object": "Owl",
+        "weight_g": 15.05,
+        "seconds": 5324,
+        "supports": true,
+        "warnings": [
+          "not_support_traditional_timelapse",
+          "not_support_traditional_timelapse"
+        ]
+      }
+    ],
+    "layer_height_mm": 0.16,
+    "sha256": "a0d54a9f93d2b2e8224357a3dab0f736d810a352c01a23a266dd25f2b13c7f58"
+  },
+  "bracket-v1-plain.3mf": {
+    "plates": [
+      {
+        "plate": 1,
+        "object": "Plain",
+        "weight_g": 13.0,
+        "seconds": 3161,
+        "supports": true,
+        "warnings": [
+          "not_support_traditional_timelapse",
+          "not_support_traditional_timelapse"
+        ]
+      }
+    ],
+    "layer_height_mm": 0.16,
+    "sha256": "6606c30b48d8487b6e9f76ca6a5ad851e6c26f5c501d03fd54b6154bbb2f3ffe"
+  },
+  "bracket-v1-unicorn-ams.3mf": {
+    "plates": [
+      {
+        "plate": 1,
+        "object": "Unicorn",
+        "weight_g": 139.08,
+        "seconds": 41294,
+        "supports": true,
+        "warnings": [
+          "not_support_traditional_timelapse",
+          "not_support_traditional_timelapse"
+        ]
+      }
+    ],
+    "layer_height_mm": 0.16,
+    "sha256": "7f45c342fcb54ae6cc5cc4c74e69a8ce8cee9643d4063fc4ea95cee8f2eb6136"
+  }
+}

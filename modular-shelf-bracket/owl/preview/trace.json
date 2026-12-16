@@ -1,0 +1,51 @@
+{
+  "sheet": "axes.png",
+  "width_mm": 40.8,
+  "marks": false,
+  "parts": [],
+  "view_hw_px": {
+    "front": [
+      454,
+      364
+    ],
+    "side": [
+      455,
+      358
+    ],
+    "top": [
+      423,
+      395
+    ],
+    "rear": [
+      462,
+      367
+    ],
+    "opposite": [
+      458,
+      362
+    ],
+    "bottom": [
+      446,
+      402
+    ]
+  },
+  "inferred_xyz_mm": [
+    42.03,
+    40.8,
+    48.89
+  ],
+  "body_xyz_mm": [
+    41.51,
+    40.56,
+    48.79
+  ],
+  "normalized_iou": {
+    "front": 0.9666,
+    "side": 0.9843,
+    "top": 0.9716,
+    "rear": 0.9907,
+    "opposite": 0.9805,
+    "bottom": 0.9749
+  },
+  "seconds": 0.69
+}

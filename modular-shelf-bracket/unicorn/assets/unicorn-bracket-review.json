@@ -1,0 +1,274 @@
+{
+  "bracket": {
+    "topology": {
+      "vertices": 4162,
+      "triangles": 8328,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistently_wound_edges": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "closed_shell_count": 1,
+      "shell_signed_volumes_mm3": [
+        3861.0788213581527
+      ],
+      "volume_mm3": 3861.0788213581527,
+      "bounds_mm": [
+        [
+          0.0,
+          -1.6653345369377348e-16,
+          -1.7763568394002505e-15
+        ],
+        [
+          30.0,
+          30.0,
+          18.0
+        ]
+      ],
+      "passed": true
+    },
+    "added_mm3": 6.382946149061966e-06,
+    "removed_mm3": 8.127177397679153,
+    "measured_radius_ranges_mm": {
+      "flange_lead": [
+        0.2996425539440923,
+        0.3000003236111375
+      ],
+      "stem_lead": [
+        0.2996425684616148,
+        0.30000015226766086
+      ],
+      "flange_shoulder": [
+        0.2996425528417674,
+        0.30000014674041886
+      ],
+      "wall_tip": [
+        0.29964255284176755,
+        0.3000001467404185
+      ],
+      "wall_side": [
+        0.2996425528417674,
+        0.3000001467404198
+      ]
+    },
+    "bracket_sections": {
+      "stem_width_mm": 15.0,
+      "flange_width_mm": 18.0,
+      "left_right_notch_depths_mm": [
+        0.5499999523162842,
+        0.5499999523162842
+      ]
+    },
+    "screw_checks": {
+      "wall": {
+        "seated_screw_mesh_mm3": 5.856864280272432e-13,
+        "driver_mm3": 0.0
+      },
+      "shelf": {
+        "seated_screw_mesh_mm3": 5.856842974879131e-13,
+        "driver_mm3": 0.0
+      }
+    }
+  },
+  "unicorn": {
+    "black": {
+      "vertices": 2697,
+      "triangles": 5386,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistently_wound_edges": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "closed_shell_count": 2,
+      "shell_signed_volumes_mm3": [
+        4.150228666280029,
+        4.149838588868803
+      ],
+      "volume_mm3": 8.300067255148832,
+      "bounds_mm": [
+        [
+          8.608539581298828,
+          -11.913287162780762,
+          35.84763717651367
+        ],
+        [
+          11.049099922180176,
+          11.913825035095215,
+          40.70237350463867
+        ]
+      ],
+      "passed": true
+    },
+    "gold": {
+      "vertices": 1749,
+      "triangles": 3494,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistently_wound_edges": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "closed_shell_count": 1,
+      "shell_signed_volumes_mm3": [
+        83.48366031697907
+      ],
+      "volume_mm3": 83.48366031697907,
+      "bounds_mm": [
+        [
+          0.6000000238418579,
+          -2.9140138626098633,
+          35.30770492553711
+        ],
+        [
+          7.62713623046875,
+          2.9140138626098633,
+          40.604698181152344
+        ]
+      ],
+      "passed": true
+    },
+    "monochrome": {
+      "vertices": 54419,
+      "triangles": 108842,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistently_wound_edges": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "closed_shell_count": 1,
+      "shell_signed_volumes_mm3": [
+        12539.426455879773
+      ],
+      "volume_mm3": 12539.426455879773,
+      "bounds_mm": [
+        [
+          0.05000000074505806,
+          -15.858183860778809,
+          0.0
+        ],
+        [
+          45.05003356933594,
+          15.063183784484863,
+          47.30398178100586
+        ]
+      ],
+      "passed": true
+    },
+    "pink": {
+      "vertices": 24704,
+      "triangles": 49412,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistently_wound_edges": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "closed_shell_count": 1,
+      "shell_signed_volumes_mm3": [
+        5247.749658778363
+      ],
+      "volume_mm3": 5247.749658778363,
+      "bounds_mm": [
+        [
+          0.05000000074505806,
+          -15.858183860778809,
+          0.0
+        ],
+        [
+          43.790748596191406,
+          15.063183784484863,
+          37.486602783203125
+        ]
+      ],
+      "passed": true
+    },
+    "white": {
+      "vertices": 39975,
+      "triangles": 79946,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistently_wound_edges": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "closed_shell_count": 1,
+      "shell_signed_volumes_mm3": [
+        7199.893069529286
+      ],
+      "volume_mm3": 7199.893069529286,
+      "bounds_mm": [
+        [
+          1.6265664100646973,
+          -12.816072463989258,
+          0.0
+        ],
+        [
+          45.05003356933594,
+          12.81639575958252,
+          47.30398178100586
+        ]
+      ],
+      "passed": true
+    }
+  },
+  "motion": {
+    "slide_and_removal_mm": 33,
+    "seated_mm3": 1.6653345369377348e-16,
+    "shelf_gap_mm": 0.05,
+    "lateral_clearance_per_side_mm": 0.15,
+    "tab_tip_rise_tested_mm": 0.55,
+    "raised_tab_interference_mm3": 2.4563624285756692e-11,
+    "slide_overlap_outside_keys_mm3": 4.066104022446296e-05,
+    "withdrawal_2mm_seated_and_at_shelf_mm3": [
+      [
+        0.607253479529188,
+        0.6072535054529822
+      ],
+      [
+        0.5100789541766196,
+        0.5100789730334674
+      ]
+    ],
+    "bearing_overlap_after_extra_0p02mm_drop_mm3": 0.9118596423018119
+  },
+  "visibility": {
+    "front": {
+      "bracket_rays": 524,
+      "exposed": 0
+    },
+    "left": {
+      "bracket_rays": 330,
+      "exposed": 0
+    },
+    "right": {
+      "bracket_rays": 330,
+      "exposed": 0
+    },
+    "underside": {
+      "bracket_rays": 524,
+      "exposed": 0
+    }
+  },
+  "receiver_missing_mm3": 6.34705117416871e-05,
+  "legacy_gauge_occupancy_mm3": {
+    "below_flange": 15.005970869268063,
+    "below_end_bridge": 0.0
+  },
+  "sha256": {
+    "bracket/bracket-v1.stl": "1977d4bc097f42d9829dc298fe8d8c91da81d453b466880700298bfe02d3cc23",
+    "unicorn/pink.stl": "b9f9d5c423305f4f1afb798e7f54c45d3bb60cd63653c5f51291b3dddbc28e20",
+    "unicorn/black.stl": "314b858af1257aba057f957174f75b93be0e6a518deefc93b3242bbe93a54b6a",
+    "unicorn/monochrome.stl": "c6cdb0bb8d59a066b27652c1720273fdd1b720913bb79764f243970f755857a6",
+    "unicorn/white.stl": "7c1f7631eeaa7e4f3fc93958c5669e7a5344fdbb30f2bc47aa813ccc05bb2b04",
+    "unicorn/gold.stl": "d2c4d60644f516b88394e88e9221312ce63bb0b0d3d8339c626c795bb2d80719"
+  }
+}

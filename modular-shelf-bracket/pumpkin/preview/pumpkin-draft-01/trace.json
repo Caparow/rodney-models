@@ -1,0 +1,64 @@
+{
+  "mm_per_front_pixel": 0.11845102505694761,
+  "front_marks_px": [
+    [
+      223,
+      300
+    ],
+    [
+      332,
+      300
+    ],
+    [
+      256,
+      321
+    ],
+    [
+      278,
+      338
+    ]
+  ],
+  "tilt_deg": 45,
+  "translation_mm": [
+    16.7,
+    0,
+    -16.7
+  ],
+  "stem_tilt_deg": 21,
+  "size_depth_width_height_mm": [
+    40.725935683763524,
+    52.0,
+    38.55969852756022
+  ],
+  "components": 1,
+  "motion": {
+    "continuous_rigid_slide_mm": 33,
+    "slide_overlap_mm3": 0.0,
+    "vertical_seating_travel_mm": 0.45,
+    "settling_overlap_mm3": 7.441946170800131e-15,
+    "seated_mm3": -1.1102230246251565e-16,
+    "two_key_intersections_on_unlifted_2mm_withdrawal_mm3": [
+      0.26115441316302185,
+      0.26115446256004543
+    ],
+    "bearing_overlap_after_extra_0p02mm_drop_mm3": 0.8170218709404832
+  },
+  "visibility": {
+    "front": {
+      "bracket_rays": 506,
+      "exposed": 0
+    },
+    "left": {
+      "bracket_rays": 315,
+      "exposed": 0
+    },
+    "right": {
+      "bracket_rays": 315,
+      "exposed": 0
+    },
+    "underside": {
+      "bracket_rays": 524,
+      "exposed": 0
+    }
+  }
+}

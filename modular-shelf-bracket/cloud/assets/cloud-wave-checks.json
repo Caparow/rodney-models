@@ -1,0 +1,55 @@
+{
+  "motion": {
+    "slide_and_removal_mm": 33,
+    "seated_mm3": 1.1102230246251565e-16,
+    "shelf_gap_mm": 0.05,
+    "lateral_clearance_per_side_mm": 0.15,
+    "tab_tip_rise_tested_mm": 0.55,
+    "raised_tab_interference_mm3": 2.4563624285756692e-11,
+    "slide_overlap_outside_keys_mm3": 4.066104022446293e-05,
+    "withdrawal_2mm_seated_and_at_shelf_mm3": [
+      [
+        0.607253479529188,
+        0.6072535054529822
+      ],
+      [
+        0.5100789541766196,
+        0.5100789730334674
+      ]
+    ],
+    "bearing_overlap_after_extra_0p02mm_drop_mm3": 0.9118596423018119
+  },
+  "side_clearance_mm": 0.16,
+  "minimum_seat_target_mm": 0.72,
+  "bracket-v1-cloud-non-ams.3mf": [
+    {
+      "plate": 1,
+      "weight_g": 12.97,
+      "seconds": 3866,
+      "warnings": [
+        "not_support_traditional_timelapse",
+        "not_support_traditional_timelapse"
+      ],
+      "support_paths": true
+    },
+    {
+      "plate": 2,
+      "weight_g": 0.21,
+      "seconds": 482,
+      "warnings": [
+        "not_support_traditional_timelapse",
+        "not_support_traditional_timelapse"
+      ],
+      "support_paths": false
+    }
+  ],
+  "bracket-v1-cloud-ams.3mf": [
+    {
+      "plate": 1,
+      "weight_g": 43.17,
+      "seconds": 10472,
+      "warnings": [],
+      "support_paths": true
+    }
+  ]
+}
