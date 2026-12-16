@@ -7,7 +7,5 @@ SWATCHES = {"terracotta":"#BB7859","white":"#FFFFFF","black":"#000000","green":"
 
 
 def cover_stl(name, color):
-    if name == "cloud":
-        variant = color if color == "monochrome" else "ams-" + color
-        return f"bracket-v1-cloud-{variant}.stl"
-    return color + ".stl"
+    variant = color if color == "monochrome" else "ams-" + color
+    return f"bracket-v1-{name}-{variant}.stl"

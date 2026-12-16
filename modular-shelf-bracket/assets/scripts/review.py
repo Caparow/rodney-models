@@ -14,7 +14,7 @@ import manifold3d as md
 import numpy as np
 
 from bambu import inspect as inspect_ams, native_save
-from plates import metadata, plate_layout, plate_parts, verify as verify_plate
+from plates import metadata, plate_layout, verify as verify_plate
 from a1mini import trays
 from bracket import OUT, ams, block, mesh, read_bracket, reference
 from orientation import SHELF_GAP, to_assembly, to_print
@@ -90,7 +90,7 @@ def bracket_review(core):
             "bracket_sections":section_sizes,"screw_checks":screws}
 
 
-def check_slice(path,name,combined,*,single=False):
+def check_slice(path,name,index,*,single):
     with zipfile.ZipFile(path) as archive:
         plate,=ET.fromstring(archive.read("Metadata/slice_info.config")).findall("plate")
         summary=metadata(plate)
@@ -98,10 +98,10 @@ def check_slice(path,name,combined,*,single=False):
         warnings=[w.get("msg") for w in plate.findall("warning")]
         assert all(w=="not_support_traditional_timelapse" for w in warnings),warnings
         names=[obj.get("name") for obj in plate.findall("object") if obj.get("skipped")=="false"]
-        assert sorted(names)==sorted([name.title()]+(["Rounded bracket"] if combined else [])),names
-        bed=json.loads(archive.read("Metadata/plate_1.json"))
+        assert sorted(names)==[name.title() if name!="bracket" else "Rounded bracket"],names
+        bed=json.loads(archive.read(f"Metadata/plate_{index}.json"))
         assert min(bed["bbox_all"][:2])>=0 and max(bed["bbox_all"][2:])<=180,bed["bbox_all"]
-        gcode=archive.read("Metadata/plate_1.gcode")
+        gcode=archive.read(f"Metadata/plate_{index}.gcode")
         features=["Inner wall","Outer wall","Support","Support interface"]
         tower_sections=gcode.count(b"; FEATURE: Prime tower\n")
         assert tower_sections==0,(path,tower_sections)
@@ -128,41 +128,28 @@ def registration(name,native):
         return {file:verify(native,OUT/name/file,count) if native else report[file]
                 for file,count in (("bracket-v1-cloud-ams.3mf",1),("bracket-v1-cloud-non-ams.3mf",2))}
     folder=OUT/name
-    if name in SINGLE_MATERIAL:
-        single_plate=folder/f"bracket-v1-{name}-set.3mf"
+    single=name in SINGLE_MATERIAL
+    result={}
+    if single:
         palette,parts=plate_layout(name,True)
-        result={"single_color_gap_mm":verify_plate(single_plate,parts,palette)}
+        cover=folder/f"bracket-v1-{name}.3mf"
+        verify_plate(cover,{name.title():parts[name.title()]},palette)
+    else:
+        cover=folder/f"bracket-v1-{name}-ams.3mf"
+        result["native_project"]=inspect_ams(cover,name)
+    projects=[(cover,[name])]
+    if name=="owl":
+        pair=folder/"bracket-v1-owl-set.3mf"
+        verify_plate(pair,parts,palette)
+        projects.append((pair,["bracket","owl"]))
+    for project,plates in projects:
+        result[project.name]=plates
         if native:
             with TemporaryDirectory(prefix="shelf-readback-") as dirname:
-                sliced=Path(dirname)/single_plate.name
-                native_save(native,single_plate,sliced,"--slice","1")
-                verify_plate(sliced,parts,palette)
-                result["single_color_slice"]=check_slice(sliced,name,True,single=True)
-        return result
-    cover=folder/f"bracket-v1-{name}-ams.3mf"
-    plate=folder/f"bracket-v1-{name}-ams-set.3mf"
-    colors=trays(name)
-    result={"native_project":inspect_ams(cover,name),
-            "plate_gap_mm":verify_plate(plate,plate_parts(name),colors)}
-    single_plate=folder/f"bracket-v1-{name}-set.3mf"
-    if name=="unicorn":
-        palette,parts=plate_layout(name,True)
-        result["single_color_gap_mm"]=verify_plate(single_plate,parts,palette)
-    if native:
-        with TemporaryDirectory(prefix="shelf-readback-") as dirname:
-            for source,combined in ((cover,False),(plate,True)):
-                sliced=Path(dirname)/source.name
-                native_save(native,source,sliced,"--slice","1")
-                if combined:
-                    result["reopened_plate_gap_mm"]=verify_plate(sliced,plate_parts(name),colors)
-                else:
-                    result["reopened_native_project"]=inspect_ams(sliced,name)
-                result["plate_slice" if combined else "cover_slice"]=check_slice(sliced,name,combined)
-            if name=="unicorn":
-                sliced=Path(dirname)/single_plate.name
-                native_save(native,single_plate,sliced,"--slice","1")
-                verify_plate(sliced,parts,palette)
-                result["single_color_slice"]=check_slice(sliced,name,True,single=True)
+                for index,model in enumerate(plates,1):
+                    sliced=Path(dirname)/f"{index}.3mf"
+                    native_save(native,project,sliced,"--slice",str(index))
+                    result[f"{project.stem}_plate_{index}"]=check_slice(sliced,model,index,single=single)
     return result
 
 
@@ -177,7 +164,7 @@ def pose(name,mono,core):
         return {"face_curvature_sagitta_over_14mm_chord_mm":relief,"face_downward_angle_deg":angle,
                 "eye_and_smile_parts":len(inlays)}
     if name=="unicorn":
-        horn=read_cover(OUT/name/"gold.stl")
+        horn=read_cover(OUT/name/cover_stl(name,"gold"))
         assert len(horn.decompose())==1 and horn.bounding_box()[0]>34
         assert len(read_cover(OUT/name/cover_stl(name,"black")).decompose())==2
         near_wall=mono.ray_cast((4,5,-60),(4,5,-15))[0].position[2]

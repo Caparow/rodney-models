@@ -3,3 +3,4 @@ __pycache__/
 /result
 /result.json
 /modular-shelf-bracket/result.json
+*.blend[0-9]*

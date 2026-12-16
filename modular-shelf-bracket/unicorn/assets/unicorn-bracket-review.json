@@ -265,10 +265,10 @@
   },
   "sha256": {
     "bracket/bracket-v1.stl": "1977d4bc097f42d9829dc298fe8d8c91da81d453b466880700298bfe02d3cc23",
-    "unicorn/pink.stl": "b9f9d5c423305f4f1afb798e7f54c45d3bb60cd63653c5f51291b3dddbc28e20",
-    "unicorn/black.stl": "314b858af1257aba057f957174f75b93be0e6a518deefc93b3242bbe93a54b6a",
-    "unicorn/monochrome.stl": "c6cdb0bb8d59a066b27652c1720273fdd1b720913bb79764f243970f755857a6",
-    "unicorn/white.stl": "7c1f7631eeaa7e4f3fc93958c5669e7a5344fdbb30f2bc47aa813ccc05bb2b04",
-    "unicorn/gold.stl": "d2c4d60644f516b88394e88e9221312ce63bb0b0d3d8339c626c795bb2d80719"
+    "unicorn/bracket-v1-unicorn-ams-white.stl": "7c1f7631eeaa7e4f3fc93958c5669e7a5344fdbb30f2bc47aa813ccc05bb2b04",
+    "unicorn/bracket-v1-unicorn-ams-gold.stl": "d2c4d60644f516b88394e88e9221312ce63bb0b0d3d8339c626c795bb2d80719",
+    "unicorn/bracket-v1-unicorn-monochrome.stl": "c6cdb0bb8d59a066b27652c1720273fdd1b720913bb79764f243970f755857a6",
+    "unicorn/bracket-v1-unicorn-ams-black.stl": "314b858af1257aba057f957174f75b93be0e6a518deefc93b3242bbe93a54b6a",
+    "unicorn/bracket-v1-unicorn-ams-pink.stl": "b9f9d5c423305f4f1afb798e7f54c45d3bb60cd63653c5f51291b3dddbc28e20"
   }
 }

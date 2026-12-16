@@ -148,6 +148,6 @@
   },
   "sha256": {
     "bracket/bracket-v1.stl": "1977d4bc097f42d9829dc298fe8d8c91da81d453b466880700298bfe02d3cc23",
-    "plain/monochrome.stl": "dcd7f4513480913b85391e528ce91178f8ca0ee0560b197243d098779717b936"
+    "plain/bracket-v1-plain-monochrome.stl": "dcd7f4513480913b85391e528ce91178f8ca0ee0560b197243d098779717b936"
   }
 }

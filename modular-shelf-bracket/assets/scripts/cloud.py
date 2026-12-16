@@ -10,7 +10,7 @@ from mathutils import Vector, Matrix
 from sculpt import body_hollow
 import studio
 
-REFERENCE = Path(__file__).resolve().parents[2]/"cloud/preview/reference.png"
+REFERENCE = Path(__file__).resolve().parents[2]/"cloud/assets/reference.png"
 TILT = 45.
 SCALE = 1.189569091796875
 TRANSLATION = (14.5125, 1.71875, -14.84375)

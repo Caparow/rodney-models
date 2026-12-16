@@ -61,10 +61,8 @@ def generate(root, output, models):
         for j, (label, value) in enumerate((("Width", width_mm), ("Depth", depth), ("Height", height_mm))):
             text(margin, row + 166 + j * 49, label, 30)
             text(margin + 136, row + 166 + j * 49, f"{value:.1f}", 30)
-        if model in ("cloud","owl"):
-            picture(root / model / "preview" / "reference.png", 0, row, False)
-        else:
-            picture(root / model / "assets" / f"{model}.png", 0, row, True)
+        reference="reference.png" if model=="cloud" else f"{model}.png"
+        picture(root / model / "assets" / reference, 0, row, model=="unicorn")
         for column, view in enumerate(("installed", "front", "side", "top"), 1):
             picture(root / model / "preview" / f"{view}.png", column, row, False)
         with sheet.with_buffer(write=True) as buffer:

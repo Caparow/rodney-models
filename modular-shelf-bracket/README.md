@@ -87,8 +87,8 @@ These ImageGen sketches explore styling. Their prompts sit beside the images. Th
 
 | Cover | Editable model | References | Fit |
 | --- | --- | --- | --- |
-| Pumpkin | [Blender](pumpkin/pumpkin-draft-02.blend) | [ImageGen reference](pumpkin/preview/pumpkin-draft-02/reference.png) | [Mounted](pumpkin/preview/pumpkin-draft-02/installed.png) · [Receiver](pumpkin/preview/pumpkin-draft-02/receiver.png) · [Checks](pumpkin/preview/pumpkin-draft-02/trace.json) |
-| Sun | [Blender](sun/sun-draft-02.blend) | [ImageGen reference](sun/preview/sun-draft-02/reference.png) | [Mounted](sun/preview/sun-draft-02/installed.png) · [Receiver](sun/preview/sun-draft-02/receiver.png) · [Checks](sun/preview/sun-draft-02/trace.json) |
+| Pumpkin | [Blender](pumpkin/pumpkin-draft-02.blend) | [ImageGen reference](pumpkin/assets/draft-02/reference.png) | [Mounted](pumpkin/preview/pumpkin-draft-02/installed.png) · [Receiver](pumpkin/preview/pumpkin-draft-02/receiver.png) · [Checks](pumpkin/preview/pumpkin-draft-02/trace.json) |
+| Sun | [Blender](sun/sun-draft-02.blend) | [ImageGen reference](sun/assets/draft-02/reference.png) | [Mounted](sun/preview/sun-draft-02/installed.png) · [Receiver](sun/preview/sun-draft-02/receiver.png) · [Checks](sun/preview/sun-draft-02/trace.json) |
 
 The [shape script](assets/scripts/draft_shapes.py) traces both bodies at 55 mm high, excluding the stem and rays. The pumpkin’s side views are reversed. The measured body depths exceed the 40 mm prompt target. Preserve the common scale. The fitted pumpkin tips its stem forward and the sun sweeps the ray tips forward for clearance. These studies have no print exports.
 
@@ -122,20 +122,34 @@ Each 0.40 mm key rides on a recessed 16.2 × 1.5 × 1.6 mm tab. The side slot is
 
 The owl, cloud, [unicorn](unicorn/assets/unicorn-bracket-review.json) and [plain cover](plain/assets/plain-bracket-review.json) passed the 33 mm slide and removal check with a modeled 0.55 mm tip rise. Both undeformed keys obstruct a 2 mm withdrawal even with the cover lifted to the shelf. The checks approximate tab movement with a linear displacement and do not predict release force, print tolerances or fatigue. Each cover concealed the bracket on all 1,708 sampled rays. The cloud review also checks screw access and color alignment.
 
-The owl and cloud still fail two earlier clearance gauges that extend beyond the current bracket. The table gives shell volume inside each gauge. The original cloud fit in the physical test despite the gauge overlaps.
+All four covers overlap the older below-flange gauge. The cloud and owl also overlap the older end-bridge gauge. These gauges extend beyond bracket-v1. The table shows occupied volume in each gauge. The original cloud fit in the physical test despite the overlaps.
 
 | Cover | Below flange (mm³) | Below end bridge (mm³) |
 | --- | ---: | ---: |
 | Cloud | 15.08 | 11.91 |
 | Owl | 56.75 | 112.10 |
+| Plain | 15.01 | 0.00 |
+| Unicorn | 15.01 | 0.00 |
 
-## Development gotchas
+## Modeling notes
 
 - **Preserve the cloud silhouette.** Compare [upright](cloud/preview/upright-front.png) and [tilted](cloud/preview/tilted-front.png) before cutting the wall and shelf. Rotate the whole cloud 45°, use one scale for the face and all five puffs, then translate toward the wall. Adjust the blend between puffs to sharpen their boundaries without cutting grooves.
-- **Check the owl from both sides.** The [six views](owl/preview/axes.png) came from this [prompt](owl/preview/prompt.txt). The [initial trace](owl/preview/trace.json) scored above 0.96 in every normalized projection, yet the [side profile](owl/preview/side.png) still needed a smoother crown. Use the paired side contours for the nape and feather tips. Inspect the feet from below.
+- **Check the owl from both sides.** The [six views](owl/assets/axes.png) came from this [prompt](owl/assets/prompt.txt). The [initial trace](owl/assets/trace.json) scored above 0.96 in every normalized projection, yet the [side profile](owl/preview/side.png) still needed a smoother crown. Use the paired side contours for the nape and feather tips. Inspect the feet from below.
 - **Separate the sculpture from the fitted cover.** Use the [side profiles](owl/preview/profiles.png) to check the intended arc. The [mounted side](owl/preview/mounted-side.png) also has to clear the shelf. Keep the rail lands and bridge fixed. Taper the surrounding shell gradually into the 21 mm wide receiver. A short transition created a lip below the shelf.
 - **Check the mesh before chasing a highlight.** The [receiver view](owl/preview/receiver.png) once showed a lip and orange triangles. The lip was real. The orange triangles on the flat top came from coloring whole faces by their centers. Check several cross-sections, shade the planar cut flat and keep the rail highlight off the top face.
 - **Rebuild the complete cover.** The owl script supplies the exterior and hollow. [covers.py](assets/scripts/covers.py) cuts the receiver and ceiling. [build.py](assets/scripts/build.py) places the seated cover. Copying only the sculpture script can change the fit. Compare the reopened assembly with the [main scene](owl/owl.blend) and check the exported mesh in assembly coordinates.
+
+## Verify the existing models
+
+Run `nix develop` at the repository root, then use these commands to check the current meshes. The second command verifies the frozen files and the third refreshes the four geometry reports.
+
+```sh
+cd modular-shelf-bracket
+shasum -a 256 -c bracket-v1.sha256
+python3 assets/scripts/review.py --pair
+```
+
+The `--pair` check tests motion and visibility against the actual bracket. Running `review.py` without that flag also enforces the historical clearance gauges above and currently stops at the plain cover. A successful slice does not establish physical fit.
 
 ## Rebuild the main models
 
@@ -159,4 +173,4 @@ blender -b --python-exit-code 1 -P assets/scripts/draft_views.py -- pumpkin sun
 
 `review.py --pair` checks all four exported covers against the bracket and records STL hashes. The section and mounted-side images, drafts 01 and the original draft collage predate the new rails. Use the receiver images for current sections.
 
-For an exterior study, run `blender -b --python-exit-code 1 -P assets/scripts/quick_preview.py -- cloud /tmp/cloud.png`. The [six-view tracing workflow](assets/concepts/trace.md) uses a separate example. Both quick previews require a graphics device. The [scripts](assets/scripts/) also include the other covers, export tools and full release checks.
+For an exterior study, run `blender -b --python-exit-code 1 -P assets/scripts/quick_preview.py -- cloud /tmp/cloud.png`. The [six-view tracing workflow](assets/concepts/trace.md) uses a separate example. Both quick previews require a graphics device. See the [concept sheets](assets/concepts/README.md) and [model scripts](assets/scripts/).

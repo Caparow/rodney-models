@@ -2,7 +2,6 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import argparse
-import shutil
 import blf
 import imbuf
 import subprocess
@@ -27,9 +26,6 @@ def render(name,revision):
     bpy.ops.object.delete()
     folder=ROOT/name/"preview"/(name+"-draft-"+revision)
     folder.mkdir(exist_ok=True)
-    if revision!="02":
-        for file in ("prompt.txt","reference.png","axes.png"):
-            shutil.copyfile(ROOT/name/"preview"/(name+"-draft-02")/file,folder/file)
     original=studio.collection("Original")
     fitted=studio.collection("Fitted")
     mounting=studio.collection("Wall and shelf")

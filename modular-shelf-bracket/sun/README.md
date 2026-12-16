@@ -14,4 +14,6 @@ Revisions 02–04 use [bracket-v1](../bracket/README.md) and passed digital moti
 
 [Draft 01](sun-draft-01.blend) predates bracket-v1 and is retained as a visual reference.
 
+[Shared reference for drafts 02–04](assets/draft-02/reference.png) · [Reference prompt](assets/draft-02/prompt.txt)
+
 [Concepts](assets/sun.png) · [Prompt](assets/sun.txt) · [Compare drafts](../preview/draft-comparison.png) · [All models](../README.md)

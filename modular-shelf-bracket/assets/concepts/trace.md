@@ -1,6 +1,6 @@
 # Fast figurine review
 
-1. Use built-in ImageGen once per concept. Reuse the [cloud prompt](../../cloud/assets/cloud-axes.txt) with the subject and proportions replaced. Keep the grid, orientation and contrast. Save the sheet and prompt under a new name in this directory. Reuse the sheet for geometry revisions.
+1. Use built-in ImageGen once per concept. Reuse the [cloud prompt](../../cloud/assets/cloud-axes.txt) with the subject and proportions replaced. Keep the grid, orientation and contrast. Save the sheet and prompt under the model’s `assets/` folder. Reuse the sheet for geometry revisions.
 2. From modular-shelf-bracket run the command below. Set width to the intended span in mm. For a first automatic silhouette intersection omit both optional flags. Use a fresh temporary directory per variant.
 3. Inspect only review.png and the summary. Top row shows front, side, top and installed. Bottom shows the corresponding meshes and the worst normalized silhouette difference across six views. Orange indicates missing volume in projection, blue indicates excess. Check pose, facial curvature and limb separation from below. High overlap can hide square ridges. Open comparison.png for all six pairs only when needed.
 
