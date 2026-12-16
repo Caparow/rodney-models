@@ -32,7 +32,7 @@ scene.cycles.samples=14
 scene.cycles.use_denoising=True
 scene.render.resolution_percentage=100
 scene.render.image_settings.file_format="PNG"
-for loc,power,size in [((-40,-60,90),165000,65),((40,60,65),90000,50)]:
+for loc,power,size in [((-40,-60,90),165000,65),((40,60,65),90000,50),((-70,-30,-40),110000,35)]:
     bpy.ops.object.light_add(type="AREA",location=loc)
     light=bpy.context.object
     light.data.energy=power
@@ -41,14 +41,15 @@ for loc,power,size in [((-40,-60,90),165000,65),((40,60,65),90000,50)]:
     light.rotation_euler=(-Vector(loc)).to_track_quat("-Z","Y").to_euler()
 for name,target,offset,width,w,h in [
         ("top",(0,0,0),(0,0,130),101,800,800),
-        ("clip",(-30,-10,7.2),(9,-100,9),10,850,590),
+        ("bottom",(0,0,0),(0,-45,-130),101,800,800),
+        ("clip",(-29.48,-5.55,8.25),(16,-100,11),13,850,590),
         ("stand",(0,0,4),(48,-103,84),109,1100,820)]:
     bpy.ops.object.camera_add(location=Vector(target)+Vector(offset))
     cam=scene.camera=bpy.context.object
     cam.name=name
     cam.data.type="ORTHO"
     cam.data.ortho_scale=width
-    cam.rotation_euler=(-Vector(offset)).to_track_quat("-Z","Y").to_euler() if offset[0] else (0,0,0)
+    cam.rotation_euler=(-Vector(offset)).to_track_quat("-Z","Y").to_euler() if name!="top" else (0,0,0)
     scene.render.resolution_x=w
     scene.render.resolution_y=h
     scene.render.filepath=str(root/"preview"/(name+".png"))

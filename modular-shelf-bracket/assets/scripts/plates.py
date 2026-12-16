@@ -96,9 +96,9 @@ def build(executable, name, *, single=False):
     package(executable,target,colors,groups)
 
 
-def package(executable,target,colors,groups,*,infill_density=None):
+def package(executable,target,colors,groups,*,process_overrides=None):
     single=len(colors)==1
-    assert single or infill_density is None
+    assert single or process_overrides is None
     folder=target.parent
     objects=[{"name":title,"parts":[{"name":part,"file":str(p),"color":slot-1}
                                      for part,(p,slot) in parts.items()]} for title,parts in groups.items()]
@@ -125,8 +125,8 @@ def package(executable,target,colors,groups,*,infill_density=None):
                         settings=json.loads(data)
                         settings.update(filament_colour=[SWATCHES[colors[0]]],curr_bed_type="Textured PEI Plate",
                                         enable_prime_tower="0")
-                        if infill_density is not None:
-                            settings["sparse_infill_density"]=infill_density
+                        if process_overrides:
+                            settings.update(process_overrides)
                         mark_process_overrides(settings)
                         data=json.dumps(settings).encode()
                     if entry.filename=="Metadata/model_settings.config":
