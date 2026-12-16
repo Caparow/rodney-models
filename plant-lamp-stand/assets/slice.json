@@ -1,0 +1,10 @@
+{
+  "weight_g": 23.22,
+  "seconds": 3741,
+  "layer_height_mm": 0.16,
+  "warnings": [
+    "not_support_traditional_timelapse",
+    "not_support_traditional_timelapse"
+  ],
+  "support_paths": false
+}
