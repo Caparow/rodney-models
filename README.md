@@ -8,6 +8,7 @@ Printable models and editable Bambu Studio projects. Open a 3MF as a project to 
 | --- | --- |
 | [Modular shelf bracket](modular-shelf-bracket/README.md) | Frozen bracket-v1 mount, four interchangeable covers and two design studies |
 | [Christmas wreath](christmas-kranz/README.md) | Separate wreath and bow projects |
+| [Christmas tree holder](christmas-tree-holder/README.md) | [A1 mini print project](christmas-tree-holder/christmas-tree-holder.3mf) · split 46 × 100 mm collar, Ø40 cavity / Ø20 stem, 4× 4×16 wood screws, support-free |
 | [Plant lamp stand](plant-lamp-stand/README.md) | [A1 mini print project](plant-lamp-stand/plant-lamp-stand.3mf) · 90 mm base, 8 mm lamp pin, 3 mm cable, 15% gyroid infill |
 | [Snow ducks](snow-ducks/README.md) | Two plates of miniature ducks, with and without hats |
 
